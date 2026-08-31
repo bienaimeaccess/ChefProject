@@ -1,0 +1,28 @@
+:root {
+  /* Screenshot look: pure black stage, white type, hot red */
+  --ink: #000000;
+  --ink-soft: #0a0606;
+  --ink-elevated: #14090a;
+  --paper: #ffffff;
+  --muted: #c8c0b8;
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #e31c23;
+  --accent-bright: #ff2d33;
+  --accent-deep: #9a0d12;
+  --glow: #ff4a3c;
+  --glow-soft: rgba(227, 28, 35, 0.32);
+  --cream: #f6f1ea;
+  --char: #120808;
+
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+
+  --space-section: clamp(3.25rem, 6vw, 5.5rem);
+  --space-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --header-h: 4.5rem;
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-glow: 0 0 48px rgba(227, 28, 35, 0.35);
+  --radius-pill: 999px;
+  --radius-card: 0.35rem;
+}
